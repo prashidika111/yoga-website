@@ -1,5 +1,4 @@
-# yoga-website
-# Kotasya Bhairab Yog Dhyan Kendra
+# Yoga Center's Website
 
 **A bilingual, story-driven website for a community yoga centre in Nagarjun, Kathmandu.**
 Designed and built by me.
