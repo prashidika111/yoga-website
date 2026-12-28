@@ -3,25 +3,15 @@
 **A bilingual, story-driven website for a community yoga centre in Nagarjun, Kathmandu.**
 Designed and built by me.
 
-**Live site:** `https://YOUR-DOMAIN` · **Languages:** English and नेपाली
+**Live site:** `kbyogkendra.org.np` · **Languages:** English and नेपाली
 
-![Home page](docs/screenshots/01-home.png)
-
-> This is a showcase repository. The source code is private because it is client work.
+> This is just a showcase repository. The source code is made intentionally private.
 
 ## The brief
 The centre began in 2014 as classes on an open ground. Its website needed to tell that story warmly, work for members of different ages, and speak both English and Nepali.
 
 ## Design
 The site was designed in Figma first, then developed in React and TypeScript, one section at a time. Each section was built to its design frame using measured positions, checked visually against it and refined before motion and the Nepali version were tuned.
-
-| Our Journey | What Makes Us Different |
-|---|---|
-| ![Journey](docs/screenshots/02-journey.png) | ![Different](docs/screenshots/03-different.png) |
-
-| Our Founder | Our Community |
-|---|---|
-| ![Founder](docs/screenshots/04-founder.png) | ![Community](docs/screenshots/05-community.png) |
 
 ## Highlights
 - **Scroll-driven storytelling:** illustrations come into focus and the hopscotch player advances as the history unfolds.
@@ -42,7 +32,7 @@ Figma · React 18 · TypeScript · Vite · Framer Motion · CSS container units 
 - **Security:** security headers configured for static hosting.
 
 ## My role
-Client communication, content organisation, information architecture, UI/UX design, front-end development, testing and release.
+Content organisation, information architecture, UI/UX design, front-end development, testing and release.
 
 ---
 
